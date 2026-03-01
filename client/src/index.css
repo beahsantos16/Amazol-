@@ -8,18 +8,18 @@
   --font-display: 'Cormorant Garamond', serif;
   --font-body: 'Poppins', sans-serif;
 
-  /* Background: Very light soft baby pink */
-  --background: 340 100% 98%;
+  /* Background: WARM baby pink tone */
+  --background: 350 100% 97%;
   
   /* Foreground: Dark gray */
-  --foreground: 0 0% 25%;
+  --foreground: 0 0% 20%;
   
-  /* Primary: Strong Pink #ff2f92 */
+  /* Primary: Strong Warm Pink #ff2f92 or warmer */
   --primary: 331 100% 59%;
   --primary-foreground: 0 0% 100%;
   
-  /* Secondary: Soft Pink */
-  --secondary: 340 70% 92%;
+  /* Secondary: Warm Soft Pink */
+  --secondary: 350 80% 94%;
   --secondary-foreground: 331 100% 30%;
   
   /* Muted */

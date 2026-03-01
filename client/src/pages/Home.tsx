@@ -64,15 +64,20 @@ export default function Home() {
       </div>
 
       {/* 2. Header */}
-      <header className="w-full py-6 flex justify-center items-center z-40 bg-background/80 backdrop-blur-md sticky top-0 border-b border-white/40">
-        <div className="text-3xl sm:text-4xl font-display font-bold tracking-[0.2em] text-primary">
+      <header className="w-full pt-12 pb-8 flex flex-col justify-center items-center z-40 bg-transparent">
+        <motion.div 
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          className="text-6xl sm:text-7xl lg:text-8xl font-display font-bold tracking-[0.25em] text-primary mb-8 drop-shadow-sm"
+        >
           AMAZOLÉ
-        </div>
+        </motion.div>
       </header>
 
       <main className="flex-1">
         {/* 3. Hero Section */}
-        <section className="relative pt-12 pb-24 overflow-hidden">
+        <section className="relative pt-4 pb-24 overflow-hidden">
           {/* Soft background decor */}
           <div className="absolute top-0 right-0 -mr-40 -mt-40 w-96 h-96 bg-primary/10 rounded-full blur-3xl pointer-events-none" />
           <div className="absolute bottom-0 left-0 -ml-20 mb-20 w-72 h-72 bg-secondary rounded-full blur-3xl pointer-events-none" />
@@ -88,7 +93,7 @@ export default function Home() {
                   <span>Cuidado e Carinho para sua Pele</span>
                 </motion.div>
                 
-                <motion.h1 variants={fadeIn} className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-gray-900 mb-6">
+                <motion.h1 variants={fadeIn} className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-gray-800 mb-6">
                   O Creme Clareador Mais Completo Para <span className="text-primary relative inline-block">
                     Axilas e Virilha Escuras, Manchas de Sol, Melasma e Acne
                     <svg className="absolute w-full h-3 -bottom-1 left-0 text-primary/30" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0,5 Q50,10 100,5" stroke="currentColor" strokeWidth="4" fill="none"/></svg>
@@ -101,10 +106,10 @@ export default function Home() {
 
                 <motion.div variants={fadeIn} className="flex flex-col items-center lg:items-start mb-8">
                   <div className="text-muted-foreground line-through text-lg mb-1">De: R$ 197,90</div>
-                  <div className="text-5xl sm:text-6xl font-bold text-gray-900 flex items-baseline gap-2 mb-4">
+                  <div className="text-5xl sm:text-7xl font-bold text-gray-800 flex items-baseline gap-2 mb-4">
                     <span className="text-2xl font-medium">Por apenas:</span> R$ 137,90
                   </div>
-                  <div className="bg-primary/10 border border-primary/20 text-primary font-bold px-6 py-2 rounded-lg inline-block transform -rotate-1">
+                  <div className="bg-primary text-white font-bold px-8 py-3 rounded-lg inline-block transform -rotate-1 shadow-lg">
                     PAGUE SOMENTE NA ENTREGA!
                   </div>
                 </motion.div>

@@ -1,0 +1,223 @@
+Create a high-converting single product sales page in HTML, CSS and minimal JavaScript.
+
+IMPORTANT:
+
+- Brand name: AMAZOLÉ
+- Product: skin brightening cream that lightens dark underarms, dark groin, sun spots, melasma and acne marks.
+- Main offer: PAY ONLY ON DELIVERY (Cash on Delivery).
+- This offer must be visually dominant across the page.
+- Every buy button must link to:
+https://app.coinzz.com.br/checkout/1-unidade-51rkw-0
+
+DESIGN REQUIREMENTS – VERY IMPORTANT:
+
+- Entire website background must use a WARM BABY PINK tone (slightly warmer pink, not cold pastel).
+- Use warm pink tones across the design.
+- No black backgrounds anywhere.
+- No cold colors dominating.
+- Text color: dark gray (not pure black).
+- The page must feel feminine, warm, elegant, premium and emotionally inviting.
+
+FONTS:
+
+- Headings: "Cormorant Garamond"
+- Body: "Poppins"
+- Elegant, delicate, sophisticated.
+
+--------------------------------------------------------
+
+TOP FIXED BAR (STRONG WARM PINK BACKGROUND):
+
+🚚 PAGUE SOMENTE NA ENTREGA — ZERO RISCO, VOCÊ SÓ PAGA QUANDO RECEBER!
+
+- Full width.
+- White text.
+- Very visible.
+- Must feel strong and reassuring.
+
+--------------------------------------------------------
+
+LOGO POSITION AND STYLE (VERY IMPORTANT):
+
+- The logo "AMAZOLÉ" MUST be ABOVE the main headline text.
+- The logo must be MORE visually prominent than the main text.
+- Increase font size significantly.
+- Use strong warm pink color (#ff2f92 or slightly warmer tone).
+- Add elegant letter spacing.
+- It must look like a luxury cosmetic brand.
+- The logo must visually dominate the top section.
+
+--------------------------------------------------------
+
+MAIN PRODUCT IMAGE – OBRIGATORY REQUIREMENT:
+
+- MUST be 100% PNG with fully transparent background.
+- REMOVE ANY WHITE BACKGROUND COMPLETELY.
+- There must be ZERO white box behind the product.
+- Only the product cutout must appear.
+- Product must appear floating.
+- Add strong soft pink glow shadow behind it.
+- Use radial pink gradient glow.
+- Add subtle floating animation.
+- Keep proportions correct.
+- Glow must look premium and smooth.
+
+--------------------------------------------------------
+
+SECOND PRODUCT IMAGE – OBRIGATORY:
+
+- MUST be 100% transparent PNG.
+- REMOVE ALL WHITE BACKGROUND.
+- No visible edges.
+- Only product cutout.
+- Add IDENTICAL pink glow shadow.
+- Must match the first image perfectly.
+- Floating effect required.
+
+This is mandatory.
+
+--------------------------------------------------------
+
+NOW USE EXACTLY THIS COPY (DO NOT CHANGE):
+
+--------------------------------------------------------
+
+LOGO (FIRST, ABOVE EVERYTHING):
+
+AMAZOLÉ
+
+--------------------------------------------------------
+
+MAIN TEXT (RIGHT BELOW LOGO):
+
+O Creme Clareador Mais Completo Para <span style="color:#ff2f92;">Axilas e Virilha Escuras, Manchas de Sol, Melasma e Acne</span>.
+Um único produto que clareia diversas áreas do corpo com resultados visíveis já nas primeiras semanas.
+
+De: R$ 197,90
+Por apenas:
+R$ 137,90
+PAGUE SOMENTE NA ENTREGA!
+
+--------------------------------------------------------
+
+PRICE DESIGN REQUIREMENTS:
+
+- Make “R$ 137,90” VERY LARGE (50px+).
+- Make R$ 197,90 crossed out and smaller.
+- Highlight “PAGUE SOMENTE NA ENTREGA!” inside warm pink box.
+- This section must be visually dominant.
+- Reinforce psychologically that payment is only after receiving.
+
+--------------------------------------------------------
+
+Add strong warm pink button:
+
+QUERO RECEBER E PAGAR NA ENTREGA
+
+(link: https://app.coinzz.com.br/checkout/1-unidade-51rkw-0)
+
+--------------------------------------------------------
+
+NEXT SECTION:
+
+Por que o AMAZOLÉ está mudando a autoestima de milhares de mulheres?
+
+Add persuasive bullet points:
+
+• Clareia axilas e virilha escuras de forma uniforme  
+• Ajuda a reduzir manchas de sol e melasma  
+• Suaviza marcas de acne  
+• Fórmula segura e dermatologicamente testada  
+• Textura leve e rápida absorção  
+• Resultados visíveis nas primeiras semanas  
+• Produto aprovado pela ANVISA  
+
+--------------------------------------------------------
+
+NEXT SECTION:
+
+Resultados Reais de Quem Já Usou AMAZOLÉ
+
+- Only display the before and after images I upload.
+- No text inside this section.
+- Clean, elegant layout.
+- Rounded corners.
+- Soft shadows.
+
+--------------------------------------------------------
+
+BELOW THAT – TESTIMONIALS:
+
+Add elegant testimonial cards.
+Soft shadows.
+Rounded corners.
+
+--------------------------------------------------------
+
+NEXT SECTION:
+
+Compra 100% Segura e Sem Riscos
+
+• Você NÃO precisa pagar antes de receber  
+• Não existe risco de golpe ou fraude  
+• O pagamento só é feito quando o produto estiver em suas mãos  
+• Processo transparente e confiável  
+• Atendimento preparado para garantir sua tranquilidade  
+• Você está em boas mãos do início ao fim  
+
+Highlight again:
+
+PAGAMENTO SOMENTE NA ENTREGA — VOCÊ SÓ PAGA QUANDO RECEBER!
+
+Add quality seal placeholder.
+Add text:
+
+Produto aprovado pela ANVISA.
+
+--------------------------------------------------------
+
+INSERT SECOND PRODUCT IMAGE HERE
+
+(Remember: fully transparent PNG, floating, identical pink glow shadow, no white background.)
+
+--------------------------------------------------------
+
+FINAL SECTION:
+
+Você Merece Se Sentir Confiante Novamente
+Pare de esconder suas axilas ou virilha escura.
+
+Pare de sofrer com manchas de sol ou acne.
+
+Resolva tudo com um único produto.
+
+AMAZOLÉ é o clareador completo que você estava esperando.
+
+Add strong warm pink button:
+
+COMPRAR AGORA E PAGAR NA ENTREGA
+
+(link: https://app.coinzz.com.br/checkout/1-unidade-51rkw-0)
+
+--------------------------------------------------------
+
+FOOTER:
+
+AMAZOLÉ © Todos os direitos reservados
+Produto cosmético. Resultados podem variar de pessoa para pessoa.
+Produto aprovado pela ANVISA.
+
+--------------------------------------------------------
+
+FINAL INSTRUCTIONS:
+
+- The logo must dominate visually.
+- Use warmer pink tones across the entire site.
+- Both product images MUST be 100% transparent PNG.
+- Remove ALL white background from product images.
+- Products must appear floating with warm pink glow shadow.
+- No black backgrounds.
+- Mobile responsive.
+- Single HTML file with embedded CSS.
+- Premium, warm, elegant, emotionally persuasive design.
+- Must look impeccable and extremely high-converting.
