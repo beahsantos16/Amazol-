@@ -1,0 +1,218 @@
+Create a high-converting single product sales page in HTML, CSS and minimal JavaScript.
+
+IMPORTANT:
+
+- Brand name: AMAZOLÉ
+- Product: skin brightening cream that lightens dark underarms, dark groin, sun spots, melasma and acne marks.
+- Main offer: PAY ONLY ON DELIVERY (Cash on Delivery).
+- This offer must be visually dominant across the page.
+- Every buy button must link to:
+https://app.coinzz.com.br/checkout/1-unidade-51rkw-0
+
+DESIGN REQUIREMENTS:
+
+- Entire website background must be VERY LIGHT SOFT BABY PINK.
+- Use tones of baby pink and strong pink (#ff2f92).
+- No black backgrounds anywhere.
+- Text color: dark gray (not pure black).
+- Design must feel feminine, delicate, elegant, premium and trustworthy.
+- Use Google Fonts:
+  Headings: "Cormorant Garamond"
+  Body: "Poppins"
+
+--------------------------------------------------------
+
+TOP FIXED BAR (FULL WIDTH – STRONG PINK BACKGROUND):
+
+🚚 PAGUE SOMENTE NA ENTREGA — ZERO RISCO, VOCÊ SÓ PAGA QUANDO RECEBER!
+
+- This bar must stay at the very top.
+- Strong pink background.
+- White text.
+- Highly visible and dominant.
+
+--------------------------------------------------------
+
+LOGO:
+
+- Display the brand name "AMAZOLÉ".
+- Size proportional to main title (not exaggerated, but strong).
+- Use strong pink color (#ff2f92).
+- Elegant letter spacing.
+- Sophisticated and delicate style.
+- Must look like premium cosmetic branding.
+
+--------------------------------------------------------
+
+MAIN PRODUCT IMAGE:
+
+- MUST be 100% PNG with fully transparent background.
+- Absolutely NO white background.
+- No visible square edges.
+- Only product cutout.
+- Add strong soft pink glow shadow behind it.
+- Create radial pink gradient glow behind product.
+- Add subtle floating animation.
+- Product must appear floating.
+- Keep proportions correct.
+- Glow must be soft, premium and elegant.
+
+--------------------------------------------------------
+
+SECOND PRODUCT IMAGE:
+
+- I will send another PNG image.
+- It MUST be completely transparent PNG.
+- No white background.
+- No visible edges.
+- Add identical pink glow shadow behind it.
+- Same floating visual pattern.
+- Must match the first product image style exactly.
+
+--------------------------------------------------------
+
+NOW USE EXACTLY THE FOLLOWING COPY (DO NOT CHANGE OR TRANSLATE):
+
+--------------------------------------------------------
+
+LOGO:
+
+AMAZOLÉ
+
+--------------------------------------------------------
+
+MAIN TEXT (RIGHT BELOW LOGO):
+
+O Creme Clareador Mais Completo Para <span style="color:#ff2f92;">Axilas e Virilha Escuras, Manchas de Sol, Melasma e Acne</span>.
+Um único produto que clareia diversas áreas do corpo com resultados visíveis já nas primeiras semanas.
+
+De: R$ 197,90
+Por apenas:
+R$ 137,90
+PAGUE SOMENTE NA ENTREGA!
+
+--------------------------------------------------------
+
+IMPORTANT DESIGN NOTES FOR PRICE SECTION:
+
+- Make “R$ 137,90” VERY LARGE (50px+).
+- Make R$ 197,90 crossed out and smaller.
+- Highlight “PAGUE SOMENTE NA ENTREGA!” in strong pink box.
+- Make this entire price area visually dominant in first fold.
+- Emphasize psychologically that payment happens only after receiving.
+
+--------------------------------------------------------
+
+Add large strong pink button:
+
+QUERO RECEBER E PAGAR NA ENTREGA
+
+(link: https://app.coinzz.com.br/checkout/1-unidade-51rkw-0)
+
+--------------------------------------------------------
+
+NEXT SECTION:
+
+Por que o AMAZOLÉ está mudando a autoestima de milhares de mulheres?
+
+Add persuasive bullet points:
+
+• Clareia axilas e virilha escuras de forma uniforme  
+• Ajuda a reduzir manchas de sol e melasma  
+• Suaviza marcas de acne  
+• Fórmula segura e dermatologicamente testada  
+• Textura leve e rápida absorção  
+• Resultados visíveis nas primeiras semanas  
+• Produto aprovado pela ANVISA  
+
+--------------------------------------------------------
+
+NEXT SECTION:
+
+Resultados Reais de Quem Já Usou AMAZOLÉ
+
+- Only display the before and after images I upload.
+- Elegant layout.
+- Rounded corners.
+- Soft shadows.
+- Clean spacing.
+- No additional text here.
+
+--------------------------------------------------------
+
+BELOW THAT – TESTIMONIALS:
+
+Add testimonial cards below images.
+Soft shadow.
+Rounded corners.
+Elegant typography.
+
+--------------------------------------------------------
+
+NEXT SECTION:
+
+Compra 100% Segura e Sem Riscos
+
+• Você NÃO precisa pagar antes de receber  
+• Não existe risco de golpe ou fraude  
+• O pagamento só é feito quando o produto estiver em suas mãos  
+• Processo transparente e confiável  
+• Atendimento preparado para garantir sua tranquilidade  
+• Você está em boas mãos do início ao fim  
+
+Highlight again in strong pink box:
+
+PAGAMENTO SOMENTE NA ENTREGA — VOCÊ SÓ PAGA QUANDO RECEBER!
+
+Add quality seal placeholder.
+Add text:
+
+Produto aprovado pela ANVISA.
+
+--------------------------------------------------------
+
+INSERT SECOND PRODUCT IMAGE HERE
+
+(Remember: fully transparent PNG, floating, identical pink glow shadow.)
+
+--------------------------------------------------------
+
+FINAL SECTION:
+
+Você Merece Se Sentir Confiante Novamente
+Pare de esconder suas axilas ou virilha escura.
+
+Pare de sofrer com manchas de sol ou acne.
+
+Resolva tudo com um único produto.
+
+AMAZOLÉ é o clareador completo que você estava esperando.
+
+Add strong pink button:
+
+COMPRAR AGORA E PAGAR NA ENTREGA
+
+(link: https://app.coinzz.com.br/checkout/1-unidade-51rkw-0)
+
+--------------------------------------------------------
+
+FOOTER:
+
+AMAZOLÉ © Todos os direitos reservados
+Produto cosmético. Resultados podem variar de pessoa para pessoa.
+Produto aprovado pela ANVISA.
+
+--------------------------------------------------------
+
+FINAL INSTRUCTIONS:
+
+- Page must feel premium and extremely trustworthy.
+- Top pink bar must be very visible.
+- Logo must be strong pink.
+- Highlight phrase must be strong pink.
+- Both product images must be 100% transparent PNG with identical pink glow shadow.
+- No black backgrounds.
+- Mobile responsive.
+- One single HTML file with embedded CSS.
+- Optimize visual hierarchy for maximum Brazilian ecommerce conversion.
+- Make the page visually irresistible and high converting.
